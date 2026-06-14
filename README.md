@@ -5,7 +5,7 @@
 ## 安装
 
 ```sh
-git clone git@github.com:uiautodev-plugins/app-list.git ~/.uiautodev/plugins/app-list
+git clone git@github.com:lixf6/app-list.git ~/.uiautodev/plugins/app-list
 ```
 
 ## 使用
