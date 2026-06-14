@@ -1,44 +1,27 @@
-# template
+# app-list plugin for uiauto.dev
 
-uiauto.dev desktop & server的插件模板项目。方便快速创建插件。
+这个插件主要提供给 uiauto.dev server 端，展示 Android 设备上已安装的应用列表，支持搜索包名、查看版本，以及按需获取单个应用的详细信息。
 
-## 使用步骤
+## 安装
 
-1. **Fork 本项目**，得到你自己的插件仓库
-2. 将 fork 后的项目克隆到本地插件目录：
-
-   ```bash
-   mkdir -p ~/.uiautodev/plugins
-   git clone 你的仓库地址 ~/.uiautodev/plugins/你的插件名
-   ```
-
-3. 启动uiautodev desktop或server版，启动后才方便调试
-4. 用 Claude 打开该项目，说 **"我要初始化项目"**，按 Claude.md 中的流程完成初始化
-
-### 入门教程
-
-假设我们现在需要一个执行shell的插件。
-按照下面我说的跟AI对话。
-
-```txt
-AI问: 这个插件是做什么的？请描述一下它的功能
-你回答：我需要实现一个执行shell的插件，输出shell命令，界面上显示shell的输出。
-AI问：请选择一个合适的名字。（挑一个合适的就行）
-AI问：请提供更多的细节？
-你回答：只保留最新的一条执行历史。请直接实现吧
+```sh
+git clone git@github.com:uiautodev-plugins/app-list.git ~/.uiautodev/plugins/app-list
 ```
 
-打开设备的控制界面 -> 插件 调试一下。
-很快一个简单的终端小插件就做出来了。 优化一下就可以跟小伙伴们分享了。
+## 使用
+
+- 启动 uiauto.dev server 端 <https://desktop.uiauto.dev>
+- 选择 Android 设备进入，进入到插件 Tab 页
+- 打开「应用列表」插件，浏览、搜索应用包名
+- 点击某一行的「详细」按钮，查看应用名称、包名和版本等信息
 
 ## 本地调试
 
-启动 uiauto.dev desktop 或 server 版本，`~/.uiautodev/plugins/` 下的插件会自动加载。开发时运行：
-
-```bash
+```sh
+npm install
 npm run dev
 ```
 
-即可实时编译 `app.ts` 的改动。
+## LICENSE
 
-
+[MIT](LICENSE)
